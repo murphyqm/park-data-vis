@@ -1,0 +1,38 @@
+name: visibility-analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - jupyter
+  - ipykernel
+  - numpy
+  - pandas
+  - geopandas
+  - shapely
+  - fiona
+  - pyproj
+  - rasterio
+  - matplotlib
+  - seaborn
+  - plotly
+  - folium
+  - scipy
+  - scikit-image
+  - networkx
+  - osmnx
+  - contextily
+  - hvplot
+  - panel
+  - holoviews
+  - datashader
+  - bokeh
+  - rtree
+  - pip
+  - pip:
+    - pyvista
+    - geopy
+    - requests
+    - tqdm
+    - alphashape
+    - descartes

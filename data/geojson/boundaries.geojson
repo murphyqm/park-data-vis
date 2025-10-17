@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-1.7750, 53.8000],
+          [-1.7450, 53.8000],
+          [-1.7450, 53.8200],
+          [-1.7750, 53.8200],
+          [-1.7750, 53.8000]
+        ]]
+      },
+      "properties": {
+        "name": "Study Area Boundary",
+        "type": "Data Collection Boundary",
+        "area_name": "Leeds City Centre Parks",
+        "data_sources": "Park boundaries, incident reports, survey data",
+        "collection_period": "2024-01-01 to 2024-12-31",
+        "responsible_authority": "Leeds City Council"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-1.7680, 53.8040],
+          [-1.7580, 53.8040],
+          [-1.7580, 53.8140],
+          [-1.7680, 53.8140],
+          [-1.7680, 53.8040]
+        ]]
+      },
+      "properties": {
+        "name": "High Priority Zone",
+        "type": "Administrative Boundary",
+        "area_name": "Central Parks District",
+        "priority_level": "High",
+        "patrol_frequency": "Daily",
+        "special_measures": "Enhanced lighting, CCTV coverage"
+      }
+    }
+  ]
+}

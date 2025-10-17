@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-1.7650, 53.8100],
+          [-1.7600, 53.8100],
+          [-1.7600, 53.8150],
+          [-1.7650, 53.8150],
+          [-1.7650, 53.8100]
+        ]]
+      },
+      "properties": {
+        "name": "Central Park",
+        "Park_name": "Central Park",
+        "type": "Urban Park",
+        "area_hectares": 12.5,
+        "facilities": "Playground, Walking paths, Benches",
+        "lighting": "Good",
+        "accessibility": "Wheelchair accessible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-1.7700, 53.8050],
+          [-1.7650, 53.8050],
+          [-1.7650, 53.8100],
+          [-1.7700, 53.8100],
+          [-1.7700, 53.8050]
+        ]]
+      },
+      "properties": {
+        "name": "Riverside Gardens",
+        "Park_name": "Riverside Gardens",
+        "type": "Community Garden",
+        "area_hectares": 8.3,
+        "facilities": "Garden plots, Tool shed, Water access",
+        "lighting": "Limited",
+        "accessibility": "Partially accessible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-1.7550, 53.8080],
+          [-1.7500, 53.8080],
+          [-1.7500, 53.8120],
+          [-1.7550, 53.8120],
+          [-1.7550, 53.8080]
+        ]]
+      },
+      "properties": {
+        "name": "Memorial Park",
+        "Park_name": "Memorial Park",
+        "type": "Memorial Park",
+        "area_hectares": 15.7,
+        "facilities": "Memorial, Seating areas, Flower beds",
+        "lighting": "Excellent",
+        "accessibility": "Fully accessible"
+      }
+    }
+  ]
+}

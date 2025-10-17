@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "bradford-leisure-tennis-merged",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::27700" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_way_id": "988540251", "leisure": "tennis", "sport": "tennis" }, "geometry": { "type": "Point", "coordinates": [ 413929.924590420443565, 447135.276259032194503 ] } }
+]
+}
